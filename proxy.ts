@@ -3,7 +3,7 @@ import { verifyToken } from "@/lib/auth";
 
 const PUBLIC_PATHS = ["/login", "/signup", "/api/auth/login", "/api/auth/signup"];
 
-export async function middleware(req: NextRequest) {
+export async function proxy(req: NextRequest) {
   const { pathname } = req.nextUrl;
 
   // Allow public paths
@@ -22,6 +22,7 @@ export async function middleware(req: NextRequest) {
 
   // Check for session token on protected routes
   const token = req.cookies.get("learniee_token")?.value;
+  console.log("[proxy] path:", pathname, "| cookie keys:", req.cookies.getAll().map(c => c.name), "| token present:", !!token);
   if (!token) {
     if (pathname.startsWith("/api/")) {
       return NextResponse.json({ error: "Not authenticated." }, { status: 401 });

@@ -3,6 +3,13 @@
 
 An ed-tech platform for parents to discover and book courses for their child.
 
+🔗 **Live Demo:** [https://your-deployment-link.vercel.app](https://your-deployment-link.vercel.app)  
+📂 **GitHub Repo:** [https://github.com/your-username/learniee](https://github.com/your-username/learniee)
+
+**Test Account:**
+- Email: `test@learniee.com`
+- Password: `test123456`
+
 ---
 
 ## What Was Built

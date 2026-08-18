@@ -1,5 +1,16 @@
 {
-  "users": [],
+  "users": [
+    {
+      "id": "488a74ad-cd26-4dcb-b9d1-54fb86218a16",
+      "name": "Test Parent",
+      "email": "test@learniee.com",
+      "passwordHash": "$2b$12$k9AAjvLK6X3QzWpetyzhsOApkati1rPUB3.0teuBxr3tWuXCx70ue",
+      "childName": "Aarav",
+      "childGrade": "Grade 5",
+      "avatarInitials": "TP",
+      "createdAt": "2026-08-18T03:13:49.185Z"
+    }
+  ],
   "courses": [
     {
       "id": "c1",
